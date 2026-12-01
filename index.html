@@ -62,27 +62,54 @@
           height: auto !important;
         }
 
-        .mobile-heading {
-          font-size: 28px !important;
-          line-height: 34px !important;
-        }
-
-        .mobile-center {
-          text-align: center !important;
-        }
-
-        .column {
-          display: block !important;
-          width: 100% !important;
-          max-width: 100% !important;
-        }
-
-        .column-padding {
-          padding: 0 0 24px 0 !important;
-        }
-
         .mobile-button {
           display: block !important;
+        }
+      }
+
+      @media screen and (max-width: 480px) {
+        .card-text-container,
+        .card-description-table {
+          width: 100% !important;
+          max-width: 136px !important;
+          table-layout: fixed !important;
+        }
+      }
+
+      @media screen and (max-width: 420px) {
+        .nav-services {
+          padding-left: 8px !important;
+        }
+
+        .nav-link {
+          padding-left: 12px !important;
+        }
+
+        .hero-headline {
+          font-size: 40px !important;
+          line-height: 46px !important;
+        }
+      }
+
+      @media screen and (max-width: 360px) {
+        .header-cell {
+          padding: 20px !important;
+        }
+
+        .header-logo {
+          width: 110px !important;
+        }
+
+        .nav-item {
+          padding-left: 6px !important;
+        }
+
+        .nav-item a {
+          font-size: 12px !important;
+        }
+
+        .hero-copy-break {
+          display: none !important;
         }
       }
     </style>
@@ -133,12 +160,12 @@
             cellpadding="0"
             cellspacing="0"
             border="0"
-            bgcolor="#ffffff"
+            bgcolor="#ebeade"
             style="width: 100%; max-width: 600px; background-color: #ebeade"
           >
             <!-- HEADER / BRANDING -->
             <tr>
-              <td style="padding: 32px">
+              <td class="header-cell" style="padding: 32px">
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
                     <!-- LOGO -->
@@ -149,6 +176,7 @@
                           width="126"
                           alt="Taskduck"
                           style="display: block; width: 126px; height: auto"
+                          class="header-logo"
                         />
                       </a>
                     </td>
@@ -163,7 +191,7 @@
                         align="right"
                       >
                         <tr>
-                          <td style="padding-left: 14px">
+                          <td class="nav-services nav-item" style="padding-left: 14px">
                             <a
                               href="https://example.com"
                               style="
@@ -175,7 +203,7 @@
                             >
                           </td>
 
-                          <td style="padding-left: 40px">
+                          <td class="nav-link nav-item" style="padding-left: 40px">
                             <a
                               href="https://example.com"
                               style="
@@ -187,7 +215,7 @@
                             >
                           </td>
 
-                          <td style="padding-left: 40px">
+                          <td class="nav-link nav-item" style="padding-left: 40px">
                             <a
                               href="https://example.com"
                               style="
@@ -206,7 +234,7 @@
               </td>
             </tr>
 
-            <!-- MAIN COPY -->
+            <!-- HERO HEADLINE -->
             <tr>
               <td class="mobile-padding" align="left" style="padding: 32px 32px 16px 32px">
                 <h1 style="margin: 0; font-family: Arial, Helvetica, sans-serif">
@@ -216,13 +244,17 @@
                     Knock, knock
                   </span>
 
-                  <span style="font-size: 48px; line-height: 56px; display: block">
-                    Here’s <span style="color: #eb1700">20% off.</span> <br />Exclusive for You
+                  <span
+                    class="hero-headline"
+                    style="font-size: 48px; line-height: 56px; display: block"
+                  >
+                    Here’s <span style="color: #eb1700">20%&nbsp;off.</span> <br />Exclusive for You
                   </span>
                 </h1>
               </td>
             </tr>
 
+            <!-- HERO SUPPORTING COPY -->
             <tr>
               <td class="mobile-padding" align="left" style="padding: 0 32px 24px 32px">
                 <p
@@ -235,8 +267,8 @@
                     color: #181715;
                   "
                 >
-                  Helping busy people survive the daily grind. <br />You work hard enough. What can
-                  we take off <br />your to-do list?
+                  Helping busy people survive the daily&nbsp;grind. <br />You work hard enough. What
+                  can we take off <br class="hero-copy-break" />your to-do list?
                 </p>
               </td>
             </tr>
@@ -323,7 +355,7 @@
               </td>
             </tr>
 
-            <!-- THREE-COLUMN CONTENT MODULE -->
+            <!-- INTRODUCTION / THREE-PHOTO MODULE -->
             <tr>
               <td
                 class="mobile-padding"
@@ -412,14 +444,14 @@
               </td>
             </tr>
 
-            <!-- SINGLE-COLUMN CONTENT MODULE -->
+            <!-- HOW IT WORKS / FEATURE CARDS -->
             <tr>
               <td
                 class="mobile-padding"
                 style="padding: 48px 32px 32px 32px; background-color: #ffffff"
                 bgcolor="#ffffff"
               >
-                <!-- THREE-PHOTO ROW -->
+                <!-- WIDE FEATURE IMAGE -->
                 <table
                   role="presentation"
                   width="100%"
@@ -495,6 +527,7 @@
 
                       <!-- TEXT CONTAINER: 136px -->
                       <table
+                        class="card-text-container"
                         role="presentation"
                         width="136"
                         cellpadding="0"
@@ -525,6 +558,7 @@
                         <tr>
                           <td align="left" style="padding: 0 16px 16px 16px">
                             <table
+                              class="card-description-table"
                               role="presentation"
                               width="136"
                               cellpadding="0"
@@ -545,7 +579,7 @@
                                       color: #181715;
                                     "
                                   >
-                                    Tell housekeepers your needs
+                                    Tell house&shy;keepers your needs
                                   </p>
                                 </td>
                                 <td width="19" style="font-size: 1px">&nbsp;</td>
@@ -589,6 +623,7 @@
 
                       <!-- TEXT CONTAINER: 136px -->
                       <table
+                        class="card-text-container"
                         role="presentation"
                         width="136"
                         cellpadding="0"
@@ -619,6 +654,7 @@
                         <tr>
                           <td align="left" style="padding: 0 16px 16px 16px">
                             <table
+                              class="card-description-table"
                               role="presentation"
                               width="136"
                               cellpadding="0"
@@ -683,6 +719,7 @@
 
                       <!-- TEXT CONTAINER: 136px -->
                       <table
+                        class="card-text-container"
                         role="presentation"
                         width="136"
                         cellpadding="0"
@@ -713,6 +750,7 @@
                         <tr>
                           <td align="left" style="padding: 0 16px 16px 16px">
                             <table
+                              class="card-description-table"
                               role="presentation"
                               width="136"
                               cellpadding="0"
@@ -765,7 +803,7 @@
                       </a>
                     </td>
 
-                    <!-- NAVIGATION -->
+                    <!-- SOCIAL MEDIA LINKS -->
                     <td align="right" valign="middle">
                       <table
                         role="presentation"
@@ -830,7 +868,7 @@
               </td>
             </tr>
 
-            <!-- OPTIONAL SECONDARY COPY -->
+            <!-- FOOTER DISCLAIMER / PREFERENCES COPY -->
             <tr>
               <td
                 class="mobile-padding"
