@@ -74,6 +74,16 @@
           max-width: 136px !important;
           table-layout: fixed !important;
         }
+
+        .intro-heading {
+          margin-left: 0 !important;
+          margin-right: 0 !important;
+        }
+
+        .intro-copy {
+          margin-left: 0 !important;
+          margin-right: 0 !important;
+        }
       }
 
       @media screen and (max-width: 420px) {
@@ -88,6 +98,10 @@
         .hero-headline {
           font-size: 40px !important;
           line-height: 46px !important;
+        }
+
+        .hero-copy-break {
+          display: none !important;
         }
       }
 
@@ -106,10 +120,6 @@
 
         .nav-item a {
           font-size: 12px !important;
-        }
-
-        .hero-copy-break {
-          display: none !important;
         }
       }
     </style>
@@ -236,7 +246,7 @@
 
             <!-- HERO HEADLINE -->
             <tr>
-              <td class="mobile-padding" align="left" style="padding: 32px 32px 16px 32px">
+              <td align="left" style="padding: 32px 32px 16px 32px">
                 <h1 style="margin: 0; font-family: Arial, Helvetica, sans-serif">
                   <span
                     style="font-size: 30px; line-height: 36px; display: block; font-weight: normal"
@@ -256,12 +266,12 @@
 
             <!-- HERO SUPPORTING COPY -->
             <tr>
-              <td class="mobile-padding" align="left" style="padding: 0 32px 24px 32px">
+              <td align="left" style="padding: 0 32px 24px 32px">
                 <p
                   style="
                     margin: 0;
                     font-family: Arial, Helvetica, sans-serif;
-                    font-size: 16px;
+                    font-size: 17px;
                     font-weight: normal;
                     line-height: 24px;
                     color: #181715;
@@ -281,8 +291,8 @@
                     xmlns:v="urn:schemas-microsoft-com:vml"
                     xmlns:w="urn:schemas-microsoft-com:office:word"
                     href="https://example.com"
-                    style="height: 48px; v-text-anchor: middle; width: 200px"
-                    arcsize="8%"
+                    style="height: 48px; v-text-anchor: middle; width: 149px"
+                    arcsize="50%"
                     strokecolor="#eb1700"
                     fillcolor="#eb1700"
                   >
@@ -301,27 +311,38 @@
                 <![endif]-->
 
                 <!--[if !mso]><!-->
-                <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="left">
+                <table
+                  role="presentation"
+                  border="0"
+                  cellpadding="0"
+                  cellspacing="0"
+                  width="149"
+                  align="left"
+                >
                   <tr>
                     <td
+                      width="149"
+                      height="48"
                       align="center"
+                      valign="middle"
                       bgcolor="#eb1700"
                       style="background-color: #eb1700; border-radius: 1000px"
                     >
                       <a
                         href="https://example.com"
                         target="_blank"
-                        class="mobile-button"
                         style="
-                          display: inline-block;
-                          padding: 15px 32px;
+                          display: block;
+                          padding: 15px 0;
+                          color: #ffffff;
                           font-family: Arial, Helvetica, sans-serif;
                           font-size: 16px;
-                          line-height: 18px;
                           font-weight: normal;
-                          color: #ffffff;
+                          line-height: 18px;
                           text-align: center;
+                          text-decoration: none;
                         "
+                        class="mobile-button"
                       >
                         Book Now
                       </a>
@@ -339,7 +360,7 @@
                   <img
                     src="assets/images/hero.png"
                     width="600"
-                    alt="Describe the main image here"
+                    alt="Illustration of housekeepers cleaning a room, with furniture and cleaning equipment"
                     class="mobile-image"
                     style="
                       display: block;
@@ -376,7 +397,7 @@
                       <img
                         src="assets/images/small1.jpg"
                         width="168"
-                        alt="Cleaning service"
+                        alt="Cleaner using a spray bottle and cloth to clean a banister"
                         style="display: block; width: 100%; max-width: 168px; height: auto"
                       />
                     </td>
@@ -387,7 +408,7 @@
                       <img
                         src="assets/images/small2.jpg"
                         width="168"
-                        alt="House cleaning"
+                        alt="Cleaner using a spray bottle and cloth to clean a television"
                         style="display: block; width: 100%; max-width: 168px; height: auto"
                       />
                     </td>
@@ -398,7 +419,7 @@
                       <img
                         src="assets/images/small3.jpg"
                         width="168"
-                        alt="Cleaning supplies"
+                        alt="Stiff-bristled broom"
                         style="display: block; width: 100%; max-width: 168px; height: auto"
                       />
                     </td>
@@ -406,6 +427,7 @@
                 </table>
 
                 <h2
+                  class="intro-heading"
                   style="
                     margin: 32px 67px 16px 67px;
                     font-family: Arial, Helvetica, sans-serif;
@@ -418,6 +440,7 @@
                   Phew - you made it! Welcome to a new way of doing things
                 </h2>
                 <p
+                  class="intro-copy"
                   style="
                     margin: 0 67px 24px 67px;
                     font-family: Arial, Helvetica, sans-serif;
@@ -430,6 +453,7 @@
                   IKEA furniture again?
                 </p>
                 <p
+                  class="intro-copy"
                   style="
                     margin: 0 67px 0 67px;
                     font-family: Arial, Helvetica, sans-serif;
@@ -465,7 +489,7 @@
                       <img
                         src="assets/images/large.jpg"
                         width="536"
-                        alt="Cleaning service"
+                        alt="Yellow cleaning gloves, a red bucket and cleaning supplies"
                         style="display: block; width: 100%; max-width: 536px; height: auto"
                       />
                     </td>
@@ -908,7 +932,7 @@
                   style="
                     margin: 0;
                     font-family: Arial, Helvetica, sans-serif;
-                    font-size: 13px;
+                    font-size: 12px;
                     line-height: 18px;
                   "
                 >
@@ -930,7 +954,7 @@
                     href="https://example.com"
                     target="_blank"
                     style="color: #444444; text-decoration: underline"
-                    >View Online</a
+                    >View&nbsp;Online</a
                   >
                 </p>
               </td>
